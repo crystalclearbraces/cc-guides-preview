@@ -1,0 +1,71 @@
+{
+  "alt-brand-example": {
+    "_note": "Copy this file, change the values, and the whole site follows. No page markup changes. Point the build at it with --brand, or open any page with ?brand=alt-brand-example.",
+    "id": "alt-brand-example",
+    "name": "Second Brand",
+    "siteName": "Second Brand Guides",
+    "tagline": "Answers, checked by people who do the work",
+    "domain": "example.com",
+    "logoMark": "dots",
+    "fonts": {
+      "display": "Cairo",
+      "body": "Cairo",
+      "displayWeight": 800,
+      "bodyWeight": 400
+    },
+    "colors": {
+      "ink": "#14261F",
+      "inkSoft": "#4A5C52",
+      "sky": "#2E7D5B",
+      "skyDeep": "#1F5C42",
+      "skyWash": "#E7F2EC",
+      "lavender": "#F1EEE3",
+      "lavenderSoft": "#F8F6EF",
+      "mist": "#FBFAF6",
+      "paper": "#FFFFFF",
+      "warm": "#C98A3E",
+      "line": "#E3DFD2",
+      "lineStrong": "#CFC9B8"
+    },
+    "cta": {
+      "label": "Talk to us",
+      "href": "self-check.html"
+    },
+    "reviewerLine": "Every guide is checked before it goes live.",
+    "footerNote": "General information, not a diagnosis."
+  },
+  "crystal-clear": {
+    "id": "crystal-clear",
+    "name": "Crystal Clear",
+    "siteName": "Crystal Clear Guides",
+    "tagline": "Dental answers, checked by clinicians",
+    "domain": "guides.crystalclearalignerlab.com",
+    "logoMark": "dots",
+    "fonts": {
+      "display": "Cairo",
+      "body": "Cairo",
+      "displayWeight": 700,
+      "bodyWeight": 400
+    },
+    "colors": {
+      "ink": "#0F173C",
+      "inkSoft": "#4C5472",
+      "sky": "#1E9FE0",
+      "skyDeep": "#0B7FB8",
+      "skyWash": "#E6F4FC",
+      "lavender": "#EFEBFA",
+      "lavenderSoft": "#F7F5FD",
+      "mist": "#FAF9FE",
+      "paper": "#FFFFFF",
+      "warm": "#F2A65A",
+      "line": "#E4E1F1",
+      "lineStrong": "#CFC9E6"
+    },
+    "cta": {
+      "label": "Book a smile assessment",
+      "href": "self-check.html"
+    },
+    "reviewerLine": "Every guide is checked by a licensed dentist before it goes live.",
+    "footerNote": "Crystal Clear is a clear-aligner clinic and lab. This site is general dental information, not a diagnosis."
+  }
+}

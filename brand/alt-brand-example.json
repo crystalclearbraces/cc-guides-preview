@@ -1,0 +1,27 @@
+{
+  "_note": "Copy this file, change the values, and the whole site follows. No page markup changes. Point the build at it with --brand, or open any page with ?brand=alt-brand-example.",
+  "id": "alt-brand-example",
+  "name": "Second Brand",
+  "siteName": "Second Brand Guides",
+  "tagline": "Answers, checked by people who do the work",
+  "domain": "example.com",
+  "logoMark": "dots",
+  "fonts": { "display": "Cairo", "body": "Cairo", "displayWeight": 800, "bodyWeight": 400 },
+  "colors": {
+    "ink": "#14261F",
+    "inkSoft": "#4A5C52",
+    "sky": "#2E7D5B",
+    "skyDeep": "#1F5C42",
+    "skyWash": "#E7F2EC",
+    "lavender": "#F1EEE3",
+    "lavenderSoft": "#F8F6EF",
+    "mist": "#FBFAF6",
+    "paper": "#FFFFFF",
+    "warm": "#C98A3E",
+    "line": "#E3DFD2",
+    "lineStrong": "#CFC9B8"
+  },
+  "cta": { "label": "Talk to us", "href": "self-check.html" },
+  "reviewerLine": "Every guide is checked before it goes live.",
+  "footerNote": "General information, not a diagnosis."
+}
